@@ -1,4 +1,4 @@
-# FAQs - Course 2: Module 1
+# FAQs - Course 2: Module 3
 If you have have a general question that is not specific to the Module 1 content, it may have already been answered [here](https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Home/).
 
 ## Table of Contents
