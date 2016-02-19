@@ -5,6 +5,7 @@ If you have have a general question that is not specific to the Module 3 content
 * [rq06 - implement redirection](#q-rq06-implement-redirection-is-failing)
 * [What's the difference between the `persisted?` and `new_record?` methods?](#q-difference-between-persisted-and-new_record)
 * [rq09 - display completed TodoItems](#q-rq09-display-completed-todoitems-is-failing)
+* [Getting 'Web Console is activated in the test environment, which is usually a mistake' error](#q-web-console-is-activated-error)
 
 ### Requirements
 -----------
@@ -37,3 +38,17 @@ http://apidock.com/rails/ActiveRecord/Persistence/new_record%3F
 
 #### Q: Display completed TodoItems is failing?
 **A:** Make sure you return the number of **completed** TodoItems. You will need to use a `where` clause to do this.
+
+#### Q: Web console is activated error?
+**A:** `web-console` is a great gem and until recently, it was automatically put into development and test groups in the Gemfile. Apparently, (**very recently**) it was decided that it should live only in development environment and NOT test environment (https://github.com/gsamokovarov/web-console/commit/4f6b6cf3877d2b261570c75ade5650c5cec7aece)
+
+Because of this, in your Gemfile (**EVEN THE PROVIDED GEMFILE**) you need to take web-console out of the block that puts it into :development AND :test groups and instead just put it into a :development group as follows
+
+```
+gem 'web-console', '~> 2.0', group: :development
+
+group :development, :test do
+  gem 'byebug'
+  gem 'spring'
+end
+```
