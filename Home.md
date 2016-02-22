@@ -43,7 +43,7 @@ http://apidock.com/rails/ActiveRecord/Persistence/new_record%3F
 #### Q: Web console is activated error?
 **A:** `web-console` is a great gem and until recently, it was automatically put into development and test groups in the Gemfile. Apparently, (**very recently**) it was decided that it should live only in development environment and NOT test environment (https://github.com/gsamokovarov/web-console/commit/4f6b6cf3877d2b261570c75ade5650c5cec7aece)
 
-Because of this, in your Gemfile (**EVEN THE PROVIDED GEMFILE**) you need to take web-console out of the block that puts it into :development AND :test groups and instead just put it into a :development group as follows
+Because of this, in your Gemfile you need to take web-console out of the block that puts it into :development AND :test groups and instead just put it into a :development group as follows
 
 ```
 gem 'web-console', '~> 2.0', group: :development
