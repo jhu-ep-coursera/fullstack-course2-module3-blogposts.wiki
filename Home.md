@@ -6,6 +6,7 @@ If you have have a general question that is not specific to the Module 3 content
 * [What's the difference between the `persisted?` and `new_record?` methods?](#q-difference-between-persisted-and-new_record)
 * [rq09 - display completed TodoItems](#q-rq09-display-completed-todoitems-is-failing)
 * [Getting 'Web Console is activated in the test environment, which is usually a mistake' error](#q-web-console-is-activated-error)
+* [Getting 'undefined method `web_console'' error](#q-undefined-method-web-console-error)
 
 ### Requirements
 -----------
@@ -52,3 +53,6 @@ group :development, :test do
   gem 'spring'
 end
 ```
+
+#### Q: Undefined method web-console error?
+**A:** Remove `config.web_console.development_only = true` or `config.web_console.development_only = true` from `application.rb`
